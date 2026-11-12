@@ -82,11 +82,10 @@ footer {
 
 .nav {
   margin-bottom: 3rem;
+  color: #565f89;
 }
 
 .nav a {
-  margin-right: 0.5rem;
-  padding: 0.25rem 0.5rem;
 }
 
 .blog-list, .project-list {

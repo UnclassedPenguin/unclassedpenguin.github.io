@@ -1,8 +1,12 @@
 - name: home
   link: /
+  dash: true
 - name: blog
   link: /blog/
+  dash: true
 - name: projects
   link: /projects/
+  dash: true
 - name: about
   link: /about/
+  dash: false
